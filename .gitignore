@@ -1,0 +1,17 @@
+# Python compiled files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.db
+
+# Optional: ignore logs or temp files
+*.log
